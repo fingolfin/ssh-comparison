@@ -39,6 +39,7 @@ protocols:
         - ssh-mldsa-65
         - ssh-mldsa-87
         - ssh-ed25519
+        - ssh-ed448
         - ecdsa-sha2-nistp256
         - ecdsa-sha2-nistp384
         - ecdsa-sha2-nistp521
@@ -91,9 +92,12 @@ protocols:
         - keyboard-interactive
         - password
         - publickey
+        - publickey-hostbound-v00@openssh.com
     extension:
         - server-sig-algs
         - ext-info-in-auth@openssh.com
+        - ping@openssh.com
+        - publickey-hostbound@openssh.com
 
 disabled-by-default:
     cipher:
