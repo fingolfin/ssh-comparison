@@ -432,10 +432,10 @@ draft-gutmann-ssh-preauth-06:
     url: https://tools.ietf.org/html/draft-gutmann-ssh-preauth-06.html
     title: "A Pre-Authentication Mechanism for SSH [ expired 2027-02-04 ]"
 
-draft-harrison-sshm-mlkem-02:
-    name: draft-harrison-sshm-mlkem-02
-    url: https://tools.ietf.org/html/draft-harrison-sshm-mlkem-02.html
-    title: "Module-Lattice Key Exchange in SSH [ expired 2026-11-28 ]"
+draft-harrison-sshm-mlkem-03:
+    name: draft-harrison-sshm-mlkem-03
+    url: https://tools.ietf.org/html/draft-harrison-sshm-mlkem-03.html
+    title: "Module-Lattice Key Exchange in SSH [ expired 2027-05-26 ]"
     protocols:
         kex:
             - mlkem512-sha256
