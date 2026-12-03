@@ -6,8 +6,8 @@ license: "[MIT](https://github.com/kmiya-culti/RLogin/blob/master/LICENSE)"
 first-release:
     date: 2005-05-16    # first release with SSH 2 support was 1.0.7
 latest-release:
-    version: 2.31.9
-    date: 2026-09-25
+    version: 2.32.0
+    date: 2026-11-23
 changelog: http://nanno.bf1.jp/softlib/man/rlogin/history.html
 client: yes
 server: no
