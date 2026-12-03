@@ -6,8 +6,8 @@ license: Proprietary
 first-release:
     date: 2022-09-02
 latest-release:
-    version: 2.0.10
-    date: 2026-10-20
+    version: 2.2.0
+    date: 2026-12-02
 client: yes
 server: no
 standalone: client
