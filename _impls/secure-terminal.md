@@ -5,8 +5,8 @@ license: Proprietary
 first-release:
     date: 2019-05-16
 latest-release:
-    version: 1.54
-    date: 2026-11-19
+    version: 1.55
+    date: 2026-11-25
 client: yes
 server: no
 standalone: client

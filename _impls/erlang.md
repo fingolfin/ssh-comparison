@@ -6,8 +6,8 @@ license: "[Apache-2.0](https://github.com/erlang/otp/blob/maint/LICENSE.txt)"
 first-release:
     date: 2005-10-25
 latest-release:
-    version: 6.0.7 (OTP 29.1.2)
-    date: 2026-10-14
+    version: 6.0.8 (OTP 29.1.3)
+    date: 2026-11-24
 changelog: https://www.erlang.org/doc/apps/ssh/notes.html
 client: yes
 server: yes

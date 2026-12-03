@@ -6,8 +6,8 @@ license: "[MIT style](https://github.com/net-ssh/net-ssh/blob/master/LICENSE.txt
 first-release:
     date: 2004-06-20    # 0.0.1, rubytalk.org/t/ann-net-ssh-0-0-1/12220
 latest-release:
-    version: 8.1.2
-    date: 2026-11-08
+    version: 8.2.0
+    date: 2026-11-25
 changelog: https://github.com/net-ssh/net-ssh/blob/master/CHANGES.txt
 client: yes
 server: no

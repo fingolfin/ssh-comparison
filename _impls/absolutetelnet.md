@@ -5,8 +5,8 @@ license: Proprietary
 first-release:
     date: 1996      # according to Wikipedia
 latest-release:
-    version: 14.23
-    date: 2026-09-25
+    version: 14.24
+    date: 2026-11-24
 changelog: https://www.celestialsoftware.net/version-history
 client: yes
 server: no
