@@ -6,8 +6,8 @@ license: "Dual license: [GPLv2](http://www.gnu.org/licenses/old-licenses/gpl-2.0
 first-release:
     date: 2019-07-19
 latest-release:
-    version: 2.6.6
-    date: 2026-09-29
+    version: 2.6.8
+    date: 2026-11-27
 changelog: https://www.oryx-embedded.com/download.html#changelog
 client: yes
 server: yes
@@ -149,6 +149,10 @@ protocols:
         - AEAD_AES_256_GCM
         - AEAD_CAMELLIA_128_GCM
         - AEAD_CAMELLIA_256_GCM
+        - umac-64@openssh.com
+        - umac-64-etm@openssh.com
+        - umac-128@openssh.com
+        - umac-128-etm@openssh.com
     userauth:
         - publickey
         - password
