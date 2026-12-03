@@ -6,8 +6,8 @@ license: "[EPL v2.0](https://www.eclipse.org/legal/epl-2.0/faq.php)"
 first-release:
     date: 2013-09-14
 latest-release:
-    version: 2.24.1
-    date: 2026-10-03
+    version: 2.24.2
+    date: 2026-11-27
 changelog: https://asyncssh.readthedocs.io/en/latest/changes.html
 client: yes
 server: yes
