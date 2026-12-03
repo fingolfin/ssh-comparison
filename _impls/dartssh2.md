@@ -6,8 +6,8 @@ license: "[MIT](https://github.com/vicajilau/dartssh2/blob/main/LICENSE)"
 first-release:
     date: 2021-10-04
 latest-release:
-    version: 4.1.0
-    date: 2026-09-04
+    version: 4.2.0
+    date: 2026-11-26
 changelog: https://github.com/vicajilau/dartssh2/blob/main/CHANGELOG.md
 client: yes
 server: no
