@@ -5,8 +5,8 @@ license: Proprietary
 first-release:
     date: 1998
 latest-release:
-    version: 10.0.3331
-    date: 2026-09-27
+    version: 10.0.3337
+    date: 2026-12-07
 changelog: https://www.smartftp.com/changelog/1
 client: yes
 server: no
@@ -51,6 +51,8 @@ protocols:
         - ssh-mldsa-44
         - ssh-mldsa-65
         - ssh-mldsa-87
+        - ssh-mldsa44-ed25519
+        - ssh-mldsa87-p384
     kex:
         - diffie-hellman-group14-sha1
         - diffie-hellman-group14-sha256
@@ -63,6 +65,7 @@ protocols:
         - curve25519-sha256
         - curve25519-sha256@libssh.org
         - mlkem768x25519-sha256
+        - mlkem1024nistp384-sha384
         - ext-info-c
         - kex-strict-c-v00@openssh.com
         - kex-strict-s-v00@openssh.com
