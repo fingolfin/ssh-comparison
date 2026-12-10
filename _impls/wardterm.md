@@ -47,6 +47,7 @@ protocols:
         - diffie-hellman-group14-sha256
         - ext-info-c
         - kex-strict-c-v00@openssh.com
+        - kex-strict-s-v00@openssh.com
     mac:
         - hmac-sha2-512-etm@openssh.com
         - hmac-sha2-256-etm@openssh.com
