@@ -6,8 +6,8 @@ license: "[Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)"
 first-release:
     date: 2022-03-13
 latest-release:
-    version: 0.65.4
-    date: 2026-11-21
+    version: 0.66.2
+    date: 2026-12-15
 changelog: https://github.com/Eugeny/russh/releases
 client: yes
 server: yes
@@ -39,6 +39,8 @@ protocols:
         - zlib@openssh.com
         - none
     hostkey:
+        - ssh-mldsa44-ed25519
+        - ssh-mldsa87-p384
         - ssh-ed25519
         - rsa-sha2-256
         - rsa-sha2-512
@@ -70,7 +72,11 @@ protocols:
         - ecdh-sha2-nistp256
         - ecdh-sha2-nistp384
         - ecdh-sha2-nistp521
+        - mlkem768nistp256-sha256
         - mlkem768x25519-sha256
+        - mlkem1024nistp384-sha384
+        - sntrup761x25519-sha512
+        - sntrup761x25519-sha512@openssh.com
         - ext-info-c
         - ext-info-s
         - kex-strict-c-v00@openssh.com
