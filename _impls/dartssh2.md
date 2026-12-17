@@ -6,8 +6,8 @@ license: "[MIT](https://github.com/vicajilau/dartssh2/blob/main/LICENSE)"
 first-release:
     date: 2021-10-04
 latest-release:
-    version: 4.2.0
-    date: 2026-11-26
+    version: 4.5.0
+    date: 2026-12-16
 changelog: https://github.com/vicajilau/dartssh2/blob/main/CHANGELOG.md
 client: yes
 server: no
@@ -47,7 +47,14 @@ protocols:
         - ecdsa-sha2-nistp384
         - ecdsa-sha2-nistp256
         - ssh-rsa                       # not default since 4.0.0
+        - ssh-ed25519-cert-v01@openssh.com         # since 4.4.0
+        - rsa-sha2-512-cert-v01@openssh.com        # since 4.4.0
+        - rsa-sha2-256-cert-v01@openssh.com        # since 4.4.0
+        - ecdsa-sha2-nistp521-cert-v01@openssh.com # since 4.4.0
+        - ecdsa-sha2-nistp384-cert-v01@openssh.com # since 4.4.0
+        - ecdsa-sha2-nistp256-cert-v01@openssh.com # since 4.4.0
     kex:
+        - mlkem768x25519-sha256         # since 4.3.0
         - curve25519-sha256             # since 2.22.4
         - curve25519-sha256@libssh.org
         - ecdh-sha2-nistp521
