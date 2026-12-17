@@ -6,8 +6,8 @@ license: "[BSD style](https://cs.opensource.google/go/x/crypto/+/master:LICENSE)
 first-release:
     date: 2022-10-19
 latest-release:
-    version: 0.59.0
-    date: 2026-11-11
+    version: 0.62.0
+    date: 2026-12-15
 #changelog: ?
 client: yes
 server: yes
@@ -47,6 +47,7 @@ protocols:
         - ssh-mldsa-44
         - ssh-mldsa-65
         - ssh-mldsa-87
+        - ssh-mldsa44-ed25519
         - ssh-rsa-cert-v01@openssh.com
         - ecdsa-sha2-nistp256-cert-v01@openssh.com
         - ecdsa-sha2-nistp384-cert-v01@openssh.com
@@ -59,6 +60,7 @@ protocols:
         - ssh-mldsa-44-cert-v01@golang.org
         - ssh-mldsa-65-cert-v01@golang.org
         - ssh-mldsa-87-cert-v01@golang.org
+        - ssh-mldsa44-ed25519-cert
     kex:
         - diffie-hellman-group1-sha1
         - diffie-hellman-group14-sha1
