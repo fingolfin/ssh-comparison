@@ -9,3 +9,5 @@ gem "jekyll", "~> 4.4.1"
 group :jekyll_plugins do
   gem "jekyll-redirect-from", "~> 0.16"
 end
+
+gem "bigdecimal", ">= 4.1"
