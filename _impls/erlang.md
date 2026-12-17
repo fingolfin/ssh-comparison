@@ -6,8 +6,8 @@ license: "[Apache-2.0](https://github.com/erlang/otp/blob/maint/LICENSE.txt)"
 first-release:
     date: 2005-10-25
 latest-release:
-    version: 6.0.8 (OTP 29.1.3)
-    date: 2026-11-24
+    version: 6.1 (OTP 29.2)
+    date: 2026-12-09
 changelog: https://www.erlang.org/doc/apps/ssh/notes.html
 client: yes
 server: yes
@@ -50,6 +50,9 @@ protocols:
         - ssh-dss               # disabled by default since 4.10
         - rsa-sha2-256              # since 4.5
         - rsa-sha2-512              # since 4.5
+        - ssh-mldsa-44              # since 6.1, disabled by default
+        - ssh-mldsa-65              # since 6.1, disabled by default
+        - ssh-mldsa-87              # since 6.1, disabled by default
     kex:
         - ecdh-sha2-nistp256
         - ecdh-sha2-nistp384
@@ -65,6 +68,8 @@ protocols:
         - curve448-sha512                    # since version 4.7.1
         - curve25519-sha256@libssh.org       # since version 4.7.1
         - mlkem768x25519-sha256              # since version 5.5
+        - mlkem768nistp256-sha256            # since version 6.1
+        - mlkem1024nistp384-sha384           # since version 6.1
         - ext-info-c                         # since 4.5
         - ext-info-s                         # since 4.5
         - kex-strict-c-v00@openssh.com

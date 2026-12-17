@@ -6,8 +6,8 @@ license: "[GPL-3.0](https://github.com/Termphin/Termphin/blob/main/LICENSE)"
 first-release:
     date: 2026-10-31
 latest-release:
-    version: 1.17.2
-    date: 2026-12-01
+    version: 1.18.0
+    date: 2026-12-09
 changelog: https://github.com/Termphin/Termphin/releases
 client: yes
 server: no

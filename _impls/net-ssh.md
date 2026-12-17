@@ -6,8 +6,8 @@ license: "[MIT style](https://github.com/net-ssh/net-ssh/blob/master/LICENSE.txt
 first-release:
     date: 2004-06-20    # 0.0.1, rubytalk.org/t/ann-net-ssh-0-0-1/12220
 latest-release:
-    version: 8.2.0
-    date: 2026-11-25
+    version: 8.3.1
+    date: 2026-12-11
 changelog: https://github.com/net-ssh/net-ssh/blob/master/CHANGES.txt
 client: yes
 server: no
@@ -87,6 +87,7 @@ protocols:
         - ecdh-sha2-nistp256
         - ecdh-sha2-nistp384
         - ecdh-sha2-nistp521
+        - mlkem768x25519-sha256
     mac:
         - hmac-md5              # disabled by default in 8.0
         - hmac-md5-96           # disabled by default in 8.0

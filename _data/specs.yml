@@ -413,10 +413,10 @@ rfc10042:
             - mlkem1024nistp384-sha384
             - mlkem768x25519-sha256
 
-draft-becker-cnsa2-ssh-profile-07:
-    name: draft-becker-cnsa2-ssh-profile-07
-    url: https://tools.ietf.org/html/draft-becker-cnsa2-ssh-profile-07.html
-    title: "Commercial National Security Algorithm (CNSA) Suite 2.0 Profile for SSH [ expired 2027-05-03 ]"
+draft-becker-cnsa2-ssh-profile-08:
+    name: draft-becker-cnsa2-ssh-profile-08
+    url: https://tools.ietf.org/html/draft-becker-cnsa2-ssh-profile-08.html
+    title: "Commercial National Security Algorithm (CNSA) Suite 2.0 Profile for SSH [ expired 2027-06-06 ]"
 
 draft-bider-ssh-server-algs-00:
     name: draft-bider-ssh-server-algs-00
@@ -506,6 +506,11 @@ draft-ietf-sshm-hostkey-update-02:
         extension:
             - hostkeys
 
+draft-ietf-sshm-sshsig-format-00:
+    name: draft-ietf-sshm-sshsig-format-00
+    url: https://tools.ietf.org/html/draft-ietf-sshm-sshsig-format-00.html
+    title: "Lightweight Secure Shell (SSH) Signature Format [ expired 2027-05-21 ]"
+
 draft-ietf-sshm-strict-kex-03:
     name: draft-ietf-sshm-strict-kex-03
     url: https://tools.ietf.org/html/draft-ietf-sshm-strict-kex-03.html
@@ -572,11 +577,6 @@ draft-josefsson-ssh-sphincs-02:
             - ssh-ed25519-slh-dsa-shake-128-24
             - ssh-ed448-slh-dsa-sha2-256-24
             - ssh-ed448-slh-dsa-shake-256-24
-
-draft-josefsson-sshsig-format-04:
-    name: draft-josefsson-sshsig-format-04
-    url: https://tools.ietf.org/html/draft-josefsson-sshsig-format-04.html
-    title: "Lightweight Secure Shell (SSH) Signature Format [ expired 2027-01-23 ]"
 
 draft-kanno-secsh-camellia-02:
     name: draft-kanno-secsh-camellia-02
