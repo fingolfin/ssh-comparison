@@ -6,8 +6,8 @@ license: Proprietary
 first-release:
     date: 2012-08-07    # as Server Auditor; App Store releaseDate, itunes.apple.com/lookup?id=549039908
 latest-release:
-    version: 8.2.0
-    date: 2026-11-11
+    version: 8.3.0
+    date: 2026-12-17
 changelog: https://docs.termius.com/changelog/ios
 client: yes
 server: no
@@ -52,6 +52,8 @@ protocols:
         - ssh-rsa-cert-v01@openssh.com
         - ssh-dss
         - ssh-dss-cert-v01@openssh.com
+        - ssh-mldsa44-ed25519       # since 8.3.0
+        - ssh-mldsa44-ed25519-cert  # since 8.3.0
         - ssh-mldsa-44  # since 7.3.3
         - ssh-mldsa-65
         - ssh-mldsa-87
