@@ -6,8 +6,8 @@ license: "[BSD](https://github.com/openssh/openssh-portable/blob/master/LICENCE)
 first-release:
     date: 1999-12-01    # according to Wikipedia
 latest-release:
-    version: 10.6p2
-    date: 2026-11-05
+    version: 10.7p1
+    date: 2026-12-28
 changelog: https://www.openssh.com/releasenotes.html
 client: yes
 server: yes
@@ -60,6 +60,7 @@ protocols:
         - ssh-ed25519-cert-v01@openssh.com  # since 6.5
         #- ssh-mldsa44-ed25519-cert-v01@openssh.com # since 10.4, removed in 10.6
         - ssh-mldsa44-ed25519-cert          # since 10.6
+        - ssh-mldsa87-p384-cert             # since 10.7
         - ssh-rsa-cert-v01@openssh.com
         #- ssh-dss-cert-v01@openssh.com      # removed in 10.0
         - rsa-sha2-256-cert-v01@openssh.com
@@ -72,12 +73,17 @@ protocols:
         - ssh-ed25519                       # since 6.5
         #- ssh-mldsa44-ed25519@openssh.com  # since 10.4, removed in 10.6
         - ssh-mldsa44-ed25519               # since 10.6
-        - ssh-rsa
+        - ssh-mldsa87-p384                  # since 10.7
+        - ssh-rsa                           # disabled by default since 8.8 (uses SHA-1)
         #- ssh-dss                           # removed in 10.0
         - sk-ecdsa-sha2-nistp256-cert-v01@openssh.com
         - sk-ecdsa-sha2-nistp256@openssh.com
         - webauthn-sk-ecdsa-sha2-nistp256-cert-v01@openssh.com
         - webauthn-sk-ecdsa-sha2-nistp256@openssh.com
+        - sk-ecdsa-sha2-nistp384-cert-v01@openssh.com           # since 10.7
+        - sk-ecdsa-sha2-nistp384@openssh.com                    # since 10.7
+        - webauthn-sk-ecdsa-sha2-nistp384-cert-v01@openssh.com  # since 10.7
+        - webauthn-sk-ecdsa-sha2-nistp384@openssh.com           # since 10.7
         - sk-ssh-ed25519-cert-v01@openssh.com
         - sk-ssh-ed25519@openssh.com
     kex:
@@ -138,6 +144,8 @@ protocols:
 disabled-by-default:
     cipher:
         - 3des-cbc
+    hostkey:
+        - ssh-rsa         # disabled by default since 8.8 (uses SHA-1)
     kex:
         - diffie-hellman-group-exchange-sha256
         - diffie-hellman-group-exchange-sha1
@@ -155,6 +163,7 @@ disabled-by-default:
         - hmac-md5-96
 
 first_kex_packet_follows: 0
+ident: "SSH-2.0-OpenSSH_10.7"
 ---
 * Probably the most widely deployed SSH implementation.
 * There are actually two versions: Regular OpenSSH is part of OpenBSD.
