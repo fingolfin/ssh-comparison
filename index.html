@@ -1,6 +1,8 @@
 ---
 layout: default
 ---
+{%- comment %} Entries link to each other as /impls/NAME.html; add the baseurl. {% endcomment -%}
+{%- assign impls_href = 'href="' | append: site.baseurl | append: '/impls/' -%}
 
 <div class="home">
 
@@ -57,7 +59,7 @@ A first release date marked &le; is the earliest release found; the first may be
   <tr data-roles="{{ meta_roles }}"
       {%- if meta_platforms.size > 0 %} data-platforms="{{ meta_platforms | join: ' ' }}"{% endif %}
       {%- if meta_langs != "" %} data-languages="{{ meta_langs }}"{% endif %}>
-    <td class="impl-name"><a href="{{ impl.url }}">{{ impl.title }}</a></td>
+    <td class="impl-name"><a href="{{ site.baseurl }}{{ impl.url }}">{{ impl.title }}</a></td>
     <td>{{ meta_role_html }}</td>
     <td>{{ meta_platform_text }}</td>
     <td>{{ impl.languages | join: ", " }}</td>
@@ -70,7 +72,7 @@ A first release date marked &le; is the earliest release found; the first may be
     <td>{{ impl.latest-release.version }}</td>
     <td>{{ impl.latest-release.date }}</td>
     <td>{{ impl.license | markdownify | strip_newlines | remove:'<p>' | remove:'</p>' }}</td>
-    <td>{% if impl.based-on %}{{ impl.based-on | markdownify | strip_newlines | remove:'<p>' | remove:'</p>' }}{% endif %}</td>
+    <td>{% if impl.based-on %}{{ impl.based-on | markdownify | strip_newlines | remove:'<p>' | remove:'</p>' | replace: 'href="/impls/', impls_href }}{% endif %}</td>
   </tr>
 {% endfor %}
 </tbody>

@@ -1,6 +1,8 @@
 ---
 layout: default
 ---
+{%- comment %} Entries link to each other as /impls/NAME.html; add the baseurl. {% endcomment -%}
+{%- assign impls_href = 'href="' | append: site.baseurl | append: '/impls/' -%}
 <h2>{{ page.title }}</h2>
 
 {% if page.help-wanted %}
@@ -45,7 +47,7 @@ If you can run this client and a Python script,
 <li>Platforms: {% if meta_platform_text != "" %}{{ meta_platform_text }}{% else %}not recorded{% endif %}</li>
 <li>Language: {% if page.languages %}{{ page.languages | join: ", " }}{% else %}not recorded{% endif %}</li>
 {% if page.based-on %}
-<li>Based on: {{ page.based-on | markdownify | strip_newlines | remove:'<p>' | remove:'</p>' }}</li>
+<li>Based on: {{ page.based-on | markdownify | strip_newlines | remove:'<p>' | remove:'</p>' | replace: 'href="/impls/', impls_href }}</li>
 {% endif %}
 </ul>
 
@@ -55,7 +57,7 @@ If you can run this client and a Python script,
 {% if page.remarks %}
 {{ page.remarks | markdownify }}
 {% endif %}
-{{ content }}
+{{ content | replace: 'href="/impls/', impls_href }}
 {% endif %}
 
 

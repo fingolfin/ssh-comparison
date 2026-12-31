@@ -35,11 +35,14 @@ jobs:
           ruby-version: "4.0"
           bundler-cache: true
 
-      - uses: actions/configure-pages@v6
+      - id: pages
+        uses: actions/configure-pages@v6
 
-      - run: bundle exec jekyll build --trace
+      # base_path is empty on a custom domain and /REPO on a fork's project page
+      - run: bundle exec jekyll build --trace --baseurl "$BASE_PATH"
         env:
           JEKYLL_ENV: production
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
 
       - uses: actions/upload-pages-artifact@v5
         with:
