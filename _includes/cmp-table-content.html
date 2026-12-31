@@ -9,7 +9,7 @@
     <th class='rotate col-impl' data-sort='support'
         data-roles='{{ meta_roles }}'
         {%- if meta_platforms.size > 0 %} data-platforms='{{ meta_platforms | join: " " }}'{% endif %}
-        {%- if meta_langs != "" %} data-languages='{{ meta_langs }}'{% endif %}><div><span><a href='{{ impl.url }}'>{{ impl.title }}</a></span></div></th>
+        {%- if meta_langs != "" %} data-languages='{{ meta_langs }}'{% endif %}><div><span><a href='{{ site.baseurl }}{{ impl.url }}'>{{ impl.title }}</a></span></div></th>
     {% endfor %}
     <th class='rotate col-count' data-sort='number'><div><span># of impls</span></div></th>
   </tr>
